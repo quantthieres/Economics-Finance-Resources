@@ -19,6 +19,8 @@ finance, business and financial markets.
 
 - [Algorithmic Trading – Machine Learning & Quant Strategies Course with Python](https://www.youtube.com/watch?v=9Y3yaoi9rUQ) - Practical course on algorithmic trading, machine learning and quantitative strategies implemented in Python.
 
+- [Sharp Research](https://www.youtube.com/@sharp_research) - Channel focused on quantitative finance, data-driven market analysis, systematic trading and research-oriented approaches to financial markets.
+
 ## Statistics and Data Science
 
 - [Cibele Russo USP](https://www.youtube.com/@cibelerussousp) - Channel with lectures and practical content on statistics, data science, visualization, econometrics and applications in R.
