@@ -24,6 +24,10 @@ Curated books on economics, finance, investing, financial markets and capital al
 
 - **Poor Charlie's Almanack** - Charles T. Munger. Collection of Charlie Munger's ideas on investing, decision-making, psychology and multidisciplinary thinking.
 
+## Forecasting and Time Series
+
+- [Forecasting: Principles and Practice](https://otexts.com/fpp3/) - Free online textbook by Rob J Hyndman and George Athanasopoulos covering practical forecasting methods, time-series evaluation and modern forecasting techniques.
+
 ## Markets and Investment Philosophy
 
 - **Where Are the Customers' Yachts?** - Fred Schwed Jr. Classic critique of Wall Street incentives, financial intermediaries and speculative behavior.
