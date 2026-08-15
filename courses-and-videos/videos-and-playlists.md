@@ -17,11 +17,15 @@ finance, business and financial markets.
 
 - [Quantum Economics and Finance](https://www.youtube.com/playlist?list=PLXQuDqjDYq23fUB_zyX6-wJYVeHlfreyM) - David Orrell’s introduction to quantum methods and their applications in economics and finance.
 
+- [Algorithmic Trading – Machine Learning & Quant Strategies Course with Python](https://www.youtube.com/watch?v=9Y3yaoi9rUQ) - Practical course on algorithmic trading, machine learning and quantitative strategies implemented in Python.
+
 ## Statistics and Data Science
 
 - [Cibele Russo USP](https://www.youtube.com/@cibelerussousp) - Channel with lectures and practical content on statistics, data science, visualization, econometrics and applications in R.
 
 - [Data Science: From Zero to Beginner](https://www.youtube.com/playlist?list=PL5WY8hdpR3yZDfcO8w7avtGqP7L9RpkM8) - Introductory playlist covering fundamental concepts and initial tools for learning data science.
+
+- [Prof. Francisco Rodrigues](https://www.youtube.com/franciscorodrigues) - Educational channel with lectures and materials on mathematics, statistics, complex systems, networks and data science.
 
 ## Python and Machine Learning
 
