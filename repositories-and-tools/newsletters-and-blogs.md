@@ -7,6 +7,8 @@ economics, finance, research and professional development.
 
 - [Bloomberg](https://www.bloomberg.com/) - Global source for financial markets, economics, companies, business and investment news.
 
+- [Financial Times](https://www.ft.com/) - Global publication covering financial markets, companies, economics, monetary policy, geopolitics and international business.
+
 - [The Economist](https://www.economist.com/) - Global publication covering economics, business, finance, geopolitics and public policy.
 
 - [Goldman Sachs Research](https://www.goldmansachs.com/what-we-do/research) - Research and analysis on companies, economies, equities, fixed income, currencies and commodities.
