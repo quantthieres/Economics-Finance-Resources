@@ -45,3 +45,7 @@ Curated books on economics, finance, investing, financial markets and capital al
 - **Seeking Wisdom: From Darwin to Munger** - Peter Bevelin. Explores mental models, cognitive biases and multidisciplinary reasoning applied to investing and decision-making.
 
 - **Only the Paranoid Survive** - Andrew S. Grove. Framework for understanding strategic inflection points, competitive disruption and business adaptation.
+
+## Academic Journals & Magazines
+
+- [Brazilian Review of Finance (RBFin)](https://rbfin.sbfin.org.br/) - Official journal of the Brazilian Finance Society, publishing research in finance, corporate finance and financial economics.
