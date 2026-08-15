@@ -59,13 +59,19 @@ microstructure, algorithmic trading, derivatives and financial modeling.
 
 - [Betting Against Beta](https://doi.org/10.1016/j.jfineco.2013.10.005) - Studies the performance of leveraged low-beta portfolios under investor funding constraints.
 
-- [Empirical Asset Pricing via Machine Learning](https://academic.oup.com/rfs/article/33/5/2223/5758276) - Comparative application of machine-learning methods to return prediction and empirical asset pricing.
-
 - [Characteristics Are Covariances: A Unified Model of Risk and Return](https://doi.org/10.1016/j.jfineco.2019.05.009) - Links firm characteristics, factor exposures and expected returns within a unified asset-pricing framework.
 
 ## Statistical Arbitrage
 
 - [Pairs Trading: Performance of a Relative-Value Arbitrage Rule](https://doi.org/10.1093/rfs/hhj020) - Empirical evaluation of a distance-based pairs-trading strategy using historical US equity data.
+
+## Machine Learning in Finance
+
+- [Machine Learning Methods in Finance: Recent Applications and Prospects](https://onlinelibrary.wiley.com/doi/10.1111/eufm.12408) - Review of recent machine-learning applications in finance and discussion of methodological challenges and future research opportunities.
+
+- [Applications of Machine Learning in Financial Transactions](https://www.sciencedirect.com/science/article/pii/S2667096826000273) - Review of machine-learning applications in financial transactions, including risk analysis, fraud detection, credit assessment and automated financial systems.
+
+- [Empirical Asset Pricing via Machine Learning](https://academic.oup.com/rfs/article/33/5/2223/5758276) - Comparative application of machine-learning methods to return prediction and empirical asset pricing.
 
 ## Foundational Market Microstructure
 
