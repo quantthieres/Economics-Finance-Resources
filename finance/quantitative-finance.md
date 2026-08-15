@@ -31,6 +31,24 @@ microstructure, algorithmic trading, derivatives and financial modeling.
 
 - [Volatility Is (Mostly) Path-Dependent](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4174589) - Evidence and modeling approaches emphasizing the path dependence of market volatility.
 
+## Volatility
+
+### Reading List
+
+- [Stochastic Volatility Modeling — Chapter 1: Introduction](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_ba17141422d44ba99daf19ee2b931544.pdf) — Lorenzo Bergomi’s introduction to volatility modeling, option risk management and the limitations of Black–Scholes hedging.
+
+- [Stochastic Volatility Modeling — Chapter 2: Local Volatility](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_6ec95469ffb74b928c64e4e5e2838447.pdf) — Bergomi’s treatment of local volatility, implied volatility, skew, curvature and smile dynamics.
+
+- [Patterns of Volatility Change](https://emanuelderman.com/wp-content/uploads/2013/09/smile-lecture9.pdf) — Emanuel Derman’s lecture on volatility regimes, smile dynamics and the implications of volatility behavior for hedging.
+
+- [Trading Volatility](https://trading-volatility.com/Trading-Volatility.pdf) — Colin Bennett’s practical reference on options, volatility, variance, correlation, skew, term structure and relative-value trading.
+
+- [Option Market-Making and Volatility Arbitrage](https://discovery.ucl.ac.uk/id/eprint/10207338/1/Risk%20Final.pdf) — Research on option market making, volatility arbitrage, inventory risk and optimal bid–ask pricing.
+
+### Code and Models
+
+- [StochVolModels](https://github.com/ArturSepp/StochVolModels) — Python implementations of stochastic-volatility models, including Heston and log-normal stochastic volatility, with pricing, calibration and Monte Carlo methods.
+
 ## Asset Pricing and Factor Investing
 
 - [Common Risk Factors in the Returns on Stocks and Bonds](https://doi.org/10.1016/0304-405X(93)90023-5) - Fama and French's foundational three-factor model for stock and bond returns.
