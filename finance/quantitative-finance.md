@@ -35,19 +35,19 @@ microstructure, algorithmic trading, derivatives and financial modeling.
 
 ### Reading List
 
-- [Stochastic Volatility Modeling — Chapter 1: Introduction](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_ba17141422d44ba99daf19ee2b931544.pdf) — Lorenzo Bergomi’s introduction to volatility modeling, option risk management and the limitations of Black–Scholes hedging.
+- [Stochastic Volatility Modeling — Chapter 1: Introduction](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_ba17141422d44ba99daf19ee2b931544.pdf) - Lorenzo Bergomi’s introduction to volatility modeling, option risk management and the limitations of Black–Scholes hedging.
 
-- [Stochastic Volatility Modeling — Chapter 2: Local Volatility](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_6ec95469ffb74b928c64e4e5e2838447.pdf) — Bergomi’s treatment of local volatility, implied volatility, skew, curvature and smile dynamics.
+- [Stochastic Volatility Modeling — Chapter 2: Local Volatility](https://www.lorenzobergomi.com/_files/ugd/c4ff5c_6ec95469ffb74b928c64e4e5e2838447.pdf) - Bergomi’s treatment of local volatility, implied volatility, skew, curvature and smile dynamics.
 
-- [Patterns of Volatility Change](https://emanuelderman.com/wp-content/uploads/2013/09/smile-lecture9.pdf) — Emanuel Derman’s lecture on volatility regimes, smile dynamics and the implications of volatility behavior for hedging.
+- [Patterns of Volatility Change](https://emanuelderman.com/wp-content/uploads/2013/09/smile-lecture9.pdf) - Emanuel Derman’s lecture on volatility regimes, smile dynamics and the implications of volatility behavior for hedging.
 
-- [Trading Volatility](https://trading-volatility.com/Trading-Volatility.pdf) — Colin Bennett’s practical reference on options, volatility, variance, correlation, skew, term structure and relative-value trading.
+- [Trading Volatility](https://trading-volatility.com/Trading-Volatility.pdf) - Colin Bennett’s practical reference on options, volatility, variance, correlation, skew, term structure and relative-value trading.
 
-- [Option Market-Making and Volatility Arbitrage](https://discovery.ucl.ac.uk/id/eprint/10207338/1/Risk%20Final.pdf) — Research on option market making, volatility arbitrage, inventory risk and optimal bid–ask pricing.
+- [Option Market-Making and Volatility Arbitrage](https://discovery.ucl.ac.uk/id/eprint/10207338/1/Risk%20Final.pdf) - Research on option market making, volatility arbitrage, inventory risk and optimal bid–ask pricing.
 
 ### Code and Models
 
-- [StochVolModels](https://github.com/ArturSepp/StochVolModels) — Python implementations of stochastic-volatility models, including Heston and log-normal stochastic volatility, with pricing, calibration and Monte Carlo methods.
+- [StochVolModels](https://github.com/ArturSepp/StochVolModels) - Python implementations of stochastic-volatility models, including Heston and log-normal stochastic volatility, with pricing, calibration and Monte Carlo methods.
 
 ## Asset Pricing and Factor Investing
 
@@ -72,6 +72,10 @@ microstructure, algorithmic trading, derivatives and financial modeling.
 - [Applications of Machine Learning in Financial Transactions](https://www.sciencedirect.com/science/article/pii/S2667096826000273) - Review of machine-learning applications in financial transactions, including risk analysis, fraud detection, credit assessment and automated financial systems.
 
 - [Empirical Asset Pricing via Machine Learning](https://academic.oup.com/rfs/article/33/5/2223/5758276) - Comparative application of machine-learning methods to return prediction and empirical asset pricing.
+
+## Quantum Economics and Finance
+
+- [Quantum Finance and Quantum Trading Systems](https://www.frontiersin.org/research-topics/21218/quantum-finance-and-quantum-trading-systems) - Frontiers research collection on quantum finance, financial prediction, quantum computing for pricing and risk, quantum trading and portfolio applications.
 
 ## Foundational Market Microstructure
 
