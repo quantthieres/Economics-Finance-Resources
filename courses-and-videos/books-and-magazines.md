@@ -1,4 +1,4 @@
-# Books
+# Books and Magazines
 
 Curated books on economics, finance, investing, financial markets and capital allocation.
 
@@ -27,6 +27,10 @@ Curated books on economics, finance, investing, financial markets and capital al
 ## Forecasting and Time Series
 
 - [Forecasting: Principles and Practice](https://otexts.com/fpp3/) - Free online textbook by Rob J Hyndman and George Athanasopoulos covering practical forecasting methods, time-series evaluation and modern forecasting techniques.
+
+## Artificial Intelligence and Asset Management
+
+- [AI in Asset Management: Tools, Applications, and Frontiers](https://rpc.cfainstitute.org/research/foundation/2025/ai-in-asset-management-book) - CFA Institute practitioner-oriented book covering unsupervised learning, deep learning, reinforcement learning, NLP, commodity futures, quantum computing and ethical AI in investment management.
 
 ## Markets and Investment Philosophy
 
